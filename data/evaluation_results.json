@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-05-18T17:01:45.422464",
+  "num_questions": 5,
+  "metrics": {
+    "faithfulness": 0.9333333333333333,
+    "answer_relevancy": NaN,
+    "context_precision": 0.9999999999666667,
+    "context_recall": 0.85
+  },
+  "targets": {
+    "faithfulness": 0.85,
+    "answer_relevancy": 0.8,
+    "context_precision": 0.75,
+    "context_recall": 0.75
+  },
+  "passed": false
+}

@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+data/vectorstore/
+data/processed/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+logs/
+*.log
+data/pipeline_state.pkl
+data/cost_log.jsonl
+data/raw_docs/
+rag_hello_world.py
