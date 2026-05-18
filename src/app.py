@@ -157,6 +157,16 @@ with tab1:
         
         if pipeline:
             
+            # SECURITY LAYER — Check before anything else
+            from security import PromptInjectionDefense
+            defense = PromptInjectionDefense()
+            is_safe, reason = defense.scan_input(question)
+        
+            if not is_safe:
+                st.error(f"🚫 Query blocked for security reasons.")
+                st.warning("Please rephrase your question to focus on regulatory compliance topics.")
+                st.stop()
+        
             # Progress indicators
             with st.spinner("🔍 Retrieving relevant chunks..."):
                 retrieved = pipeline.retriever.retrieve_hybrid(question, top_k=3)
